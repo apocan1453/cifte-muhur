@@ -8,7 +8,8 @@ Gerilim ani korkutmalardan değil sesten, karanlıktan ve saklanmaktan geliyor. 
 
 ## Oynamak
 
-[cifte-muhur.html dosyasını indir](https://github.com/apocan1453/cifte-muhur/releases/latest/download/cifte-muhur.html), Chrome veya Edge ile aç. Kurulum gerekmez.
+- **Tarayıcıda:** [apocan1453.github.io/cifte-muhur](https://apocan1453.github.io/cifte-muhur/)
+- **İndirerek:** [cifte-muhur.html dosyasını indir](https://github.com/apocan1453/cifte-muhur/releases/latest/download/cifte-muhur.html), Chrome veya Edge ile aç. Kurulum gerekmez.
 
 Three.js CDN'den yüklendiği için internet bağlantısı gerekir. Oyun klavye ve fare ister, telefonda oynanmaz.
 
