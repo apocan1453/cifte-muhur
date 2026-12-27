@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çifte Mühür</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sahne"></canvas>
+
+<div id="hud" hidden>
+  <div id="hedef"></div>
+  <div id="ortu"></div>
+  <div id="nisan"></div>
+  <div id="etkilesim"></div>
+  <div id="ipucu"></div>
+  <div id="bildirim"></div>
+  <div id="altyazi" aria-live="polite"></div>
+  <div id="secim" hidden></div>
+  <div id="kadran" hidden></div>
+  <div id="nefes" hidden><i></i></div>
+
+  <div id="sol">
+    <svg id="nazar" viewBox="0 0 100 100" role="img" aria-label="Nazar boncuğu">
+      <circle cx="50" cy="50" r="46" fill="#123a7a"/><circle cx="50" cy="50" r="31" fill="#e6ebea"/><circle cx="50" cy="50" r="20" fill="#5fa9d6"/><circle cx="50" cy="50" r="10" fill="#0a0d14"/><ellipse cx="34" cy="26" rx="12" ry="6" fill="#fff" opacity=".22" transform="rotate(-35 34 26)"/>
+      <g fill="none" stroke="#05070b" stroke-width="2.6" stroke-linejoin="round">
+        <path d="M50 4 46 20 54 31 49 44"/><path d="M96 58 80 54 70 61 58 54"/><path d="M12 76 27 66 33 70 43 56"/><path d="M80 14 70 28 72 36 57 46"/><path d="M60 95 56 78 63 70 53 57M4 42 20 44 28 38 41 47"/>
+      </g>
+    </svg>
+    <div id="yag" role="img" aria-label="Lamba yağı"><i></i></div>
+    <div id="ses" role="img" aria-label="Çıkardığın ses"><i></i></div>
+    <div id="akil" role="img" aria-label="Akıl"><i></i></div>
+  </div>
+
+  <div id="sag">
+    <div id="radyo" hidden><b></b><span></span><div class="skala"><i></i></div><div class="sinyal"><i></i></div></div>
+    <svg id="pusula" viewBox="0 0 100 100" role="img" aria-label="Pusula">
+      <circle cx="50" cy="50" r="46" fill="#17130d" stroke="#a98240" stroke-width="5"/><g stroke="#a98240" stroke-width="2"><path d="M50 10v8M50 82v8M10 50h8M82 50h8"/></g>
+      <g id="ibre"><path d="M50 15 56 50H44z" fill="#d8543c"/><path d="M50 85 56 50H44z" fill="#8c8674"/></g><circle cx="50" cy="50" r="4" fill="#d9b566"/>
+    </svg>
+  </div>
+</div>
+
+<div id="ekran"></div>
+
+<script src="src/config.js"></script>
+<script src="src/core/util.js"></script>
+<script src="src/core/save.js"></script>
+<script src="src/core/save-schema.js"></script>
+<script src="src/data/story1.js"></script>
+<script src="src/data/level1.js"></script>
+<script src="src/data/story2.js"></script>
+<script src="src/data/level2.js"></script>
+<script src="src/data/story3.js"></script>
+<script src="src/data/level3.js"></script>
+<script src="src/logic/space.js"></script>
+<script src="src/logic/equipment.js"></script>
+<script src="src/logic/fireclock.js"></script>
+<script src="src/logic/karakoncolos.js"></script>
+<script src="src/logic/act23.js"></script>
+<script src="src/logic/acts.js"></script>
+<script src="src/logic/sim.js"></script>
+<script src="src/render/textures.js"></script>
+<script src="src/render/world.js"></script>
+<script src="src/render/deepworld.js"></script>
+<script src="src/render/view.js"></script>
+<script src="src/audio/audio.js"></script>
+<script src="src/audio/sfx23.js"></script>
+<script src="src/ui/epilogue.js"></script>
+<script src="src/ui/ui.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
